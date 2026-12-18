@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-10-12T09:43:04.461327436Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-18T01:00:26.154661212Z",
     "templateType": "trip_g",
     "propertyId": "db6bec0c-bd03-4ca2-b7ce-a6f185f022b9",
     "homepageId": "01a110d5-5fc9-724f-a6f1-cf69e3007ffe"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 30분\n※ 오후 23시 50분 이후 도착할 시에는 사전연락 필수입니다.",
-    "usageGuide": "- 오션뷰 객실: 스탠다드 로얄, 디럭스 A, 디럭스 로얄, 패밀리 골드, VIP(특실)\n- 스탠다드 침대, 스탠다드 온돌, 스탠다드 로얄, 디럭스 A 객실은 취사 불가\n- 대게, 게, 홍어 등 냄새가 심한 음식 반입 금지\n- 제한 품목 반입으로 인해 객실 제공 불가 시 배상 책임 발생 가능\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 30분\n※ 오후 23시 50분 이후 도착할 시에는 사전연락 필수입니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 10,000원, 아동 1인 10,000원, 유아 1인 10,000원\n(1박기준/현장결제)\n※ 2인 초과 시 전연령 1인당 10,000원 추가 요금 부과\n※ 최대인원 초과 입실불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 숙소 바로 앞 하조대 해수욕장\n- 도보 3분 거리 CU편의점\n- 차량 1분/도보 9분 거리 하나로마트\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n영동고속도로 주문진IC에서 7번 국도를 타고 속초 방면으로 12분 정도 오시면 하조대해수욕장으로 오시면 됩니다.",
+    "usageGuide": "[공지사항]\n- 오션뷰 객실: 스탠다드 로얄, 디럭스 A, 디럭스 로얄, 패밀리 골드, VIP(특실)\n- 스탠다드 침대, 스탠다드 온돌, 스탠다드 로얄, 디럭스 A 객실은 취사 불가\n- 대게, 게, 홍어 등 냄새가 심한 음식 반입 금지\n- 제한 품목 반입으로 인해 객실 제공 불가 시 배상 책임 발생 가능\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 30분\n※ 오후 23시 50분 이후 도착할 시에는 사전연락 필수입니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 2인 초과 시 전연령 1인당 10,000원 추가 요금 부과\n※ 최대인원 초과 입실불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 숙소 바로 앞 하조대 해수욕장\n- 도보 3분 거리 CU편의점\n- 차량 1분/도보 9분 거리 하나로마트\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n영동고속도로 주문진IC에서 7번 국도를 타고 속초 방면으로 12분 정도 오시면 하조대해수욕장으로 오시면 됩니다.",
     "reservationGuide": "- 오션뷰 객실: 스탠다드 로얄, 디럭스 A, 디럭스 로얄, 패밀리 골드, VIP(특실)\n- 스탠다드 침대, 스탠다드 온돌, 스탠다드 로얄, 디럭스 A 객실은 취사 불가\n- 대게, 게, 홍어 등 냄새가 심한 음식 반입 금지\n- 제한 품목 반입으로 인해 객실 제공 불가 시 배상 책임 발생 가능",
     "province": "도/시",
     "city": "시/군/구",
@@ -36,9 +36,9 @@
       "주차장"
     ],
     "nearbyAttractions": [
-      "해수욕장",
       "바다(도보5분)",
-      "바다(바로앞)"
+      "바다(바로앞)",
+      "해수욕장"
     ],
     "services": [ ],
     "propertyThemes": [ ],
@@ -237,7 +237,7 @@
           {
             "id": "d3426721-2994-4289-ae6a-7b847bced73b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/s15y8uKFqoQp.jpg",
-            "sortOrder": 0,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -247,7 +247,7 @@
           {
             "id": "68c07743-70a6-48a6-bd21-3d5bd7b895e3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/Enly1ANMe7hS.jpg",
-            "sortOrder": 0,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -255,7 +255,7 @@
           {
             "id": "e38eb7bc-2ab3-4120-9c18-61590682257c",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/vyzMRCwVqZtp.jpg",
-            "sortOrder": 1,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -263,7 +263,7 @@
           {
             "id": "d42e2753-477c-4a8a-8167-4865f5f6ba35",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/KeUOj5cbG4yY.jpg",
-            "sortOrder": 2,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -271,7 +271,7 @@
           {
             "id": "0933160d-9df7-4460-a017-4925bc26e6bf",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/g86TW04LPjfV.jpg",
-            "sortOrder": 3,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -279,7 +279,7 @@
           {
             "id": "2e20e85c-1f49-4d80-a67f-1c1ce0aaa63a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/Pzd7jXmax3li.jpg",
-            "sortOrder": 4,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -287,7 +287,7 @@
           {
             "id": "15f6239a-d69f-4ddb-a3f0-27d2c3d69d89",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/4IaiKfPxXC1u.jpg",
-            "sortOrder": 5,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -295,7 +295,7 @@
           {
             "id": "76d75709-0947-4484-936b-79677033c237",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/cBqeVQAxlI29.jpg",
-            "sortOrder": 6,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -303,7 +303,7 @@
           {
             "id": "643e0fdd-a38f-4cf3-9223-0352edc6af3e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/02/13/b8fDcX5PywHK.jpg",
-            "sortOrder": 7,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -352,18 +352,18 @@
         }
       ],
       "amenities": [
+        "헤어드라이어",
         "수건",
-        "침대방",
-        "욕실용품",
-        "냉장고",
         "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
         "샴푸",
         "바디워시",
-        "헤어드라이어",
-        "TV",
-        "전기포트",
         "무료 WiFi",
-        "금연"
+        "욕실용품"
       ],
       "roomViews": [
         "마운틴뷰"
@@ -387,7 +387,7 @@
         {
           "thumbnail": [
             {
-              "id": "58e3fbc8-e6a2-471a-95ca-d7be00ff95fa",
+              "id": "01a18b4f-ce10-7c94-ab4c-540eb8edb13f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Nty6U3jJ17BW.jpg",
               "sortOrder": 1,
               "description": "",
@@ -397,7 +397,7 @@
           ],
           "interior": [
             {
-              "id": "f5afe457-e10d-4f2c-8255-9b9d0041e722",
+              "id": "01a18b4f-ce11-73dc-a8a9-2d9f04cd4737",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/YJLjgCDR2z6N.jpg",
               "sortOrder": 2,
               "description": "",
@@ -405,7 +405,7 @@
               "blockId": null
             },
             {
-              "id": "cf841e85-3ddb-4663-9335-6dbcd81120a3",
+              "id": "01a18b4f-ce11-7525-9d8c-d472c3d1d23a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/20/lBW86bVwgCPa.jpg",
               "sortOrder": 3,
               "description": "",
@@ -413,7 +413,7 @@
               "blockId": null
             },
             {
-              "id": "0f4e1bab-51a3-432e-aa10-76d0b5c20ecb",
+              "id": "01a18b4f-ce11-7657-8c41-864655a9e4d7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/cqzK2jPOErVy.jpg",
               "sortOrder": 4,
               "description": "",
@@ -421,7 +421,7 @@
               "blockId": null
             },
             {
-              "id": "fc58eb2a-077f-42d8-9562-8a3ee39f33ef",
+              "id": "01a18b4f-ce11-77b8-aa34-dbc1fbf02eee",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/f18LPDFaCjNy.jpg",
               "sortOrder": 5,
               "description": "",
@@ -429,7 +429,7 @@
               "blockId": null
             },
             {
-              "id": "8a830209-bb69-43fc-b519-5a4252a7d0b6",
+              "id": "01a18b4f-ce11-787f-a57f-859f27f49638",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/TeqNgsfk59wy.jpg",
               "sortOrder": 6,
               "description": "",
@@ -441,80 +441,6 @@
         }
       ],
       "displayOrder": 1
-    },
-    {
-      "id": "fffb81a1-b0bd-4a28-bce4-15ef3dac5488",
-      "name": "스탠다드 침대 -8",
-      "description": "",
-      "roomInfo": "",
-      "usageGuide": "원룸형: 침대룸+화장실 \r\n* 취사불가 \r\n\r\n[ 인 원 추 가 요 금 ]\r\n(1박기준/현장결제)\r\n영유아포함 1인당 10,000원\r\n※ 최대인원 초과 입실불가",
-      "group": null,
-      "size": 3.31,
-      "baseOccupancy": 2,
-      "maxOccupancy": 4,
-      "totalRoomCount": {
-        "bedroom": 1,
-        "bathroom": 1,
-        "livingRoom": 0,
-        "ondol": 0,
-        "kitchen": 0
-      },
-      "bedTypes": [
-        "더블 베드"
-      ],
-      "bedConfigs": [
-        {
-          "roomIndex": 1,
-          "roomKind": "bedroom",
-          "bedCount": {
-            "double": 1,
-            "single": 0,
-            "bunkBed": 0,
-            "queen": 0,
-            "king": 0,
-            "family": 0,
-            "sofaBed": 0,
-            "beddingSet": 0
-          }
-        }
-      ],
-      "amenities": [
-        "냉장고",
-        "수건",
-        "침대방",
-        "전기포트",
-        "무료 WiFi",
-        "에어컨",
-        "샴푸",
-        "바디워시",
-        "헤어드라이어",
-        "TV",
-        "금연"
-      ],
-      "roomViews": [ ],
-      "roomStructures": [
-        "원룸형"
-      ],
-      "status": "inactive",
-      "timeSettings": {
-        "timeSettingType": "property",
-        "checkin": "",
-        "checkout": "",
-        "checkinDeadline": ""
-      },
-      "roomOptions": {
-        "petState": "N",
-        "poolState": "N",
-        "barbecueState": "N"
-      },
-      "images": [
-        {
-          "thumbnail": [ ],
-          "interior": [ ],
-          "exterior": [ ]
-        }
-      ],
-      "displayOrder": 8
     },
     {
       "id": "cf674ea4-d535-4754-ab83-2c101133997b",
@@ -554,17 +480,17 @@
       ],
       "amenities": [
         "헤어드라이어",
-        "TV",
-        "바디워시",
         "수건",
-        "샴푸",
-        "욕실용품",
-        "침대방",
-        "냉장고",
-        "무료 WiFi",
         "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
+        "침대방",
         "금연",
-        "전기포트"
+        "샴푸",
+        "바디워시",
+        "무료 WiFi",
+        "욕실용품"
       ],
       "roomViews": [
         "바다전망(씨뷰)"
@@ -588,7 +514,7 @@
         {
           "thumbnail": [
             {
-              "id": "9517758b-791f-4295-b2c1-5ccc510bd9d3",
+              "id": "01a18b4f-9cee-71b9-a07c-758502b69711",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Ase3RKB2I5Jt.jpg",
               "sortOrder": 1,
               "description": "",
@@ -598,7 +524,7 @@
           ],
           "interior": [
             {
-              "id": "59815271-2398-430e-a85c-815ba7676ca7",
+              "id": "01a18b4f-9cee-7b47-bcbf-39fc101de403",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/XMd5gnBSGEwN.jpg",
               "sortOrder": 2,
               "description": "",
@@ -606,7 +532,7 @@
               "blockId": null
             },
             {
-              "id": "834fefa1-4385-4e9d-b702-45ff17a2aa39",
+              "id": "01a18b4f-9cee-7d29-894c-49f532be0a59",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/84AaqEduCMc3.jpg",
               "sortOrder": 3,
               "description": "",
@@ -614,7 +540,7 @@
               "blockId": null
             },
             {
-              "id": "8602d1b2-22f3-49f7-b7ee-bafb8ac44c03",
+              "id": "01a18b4f-9cf2-7590-a140-74be604b492c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/aZUyb72sNoDi.jpg",
               "sortOrder": 4,
               "description": "",
@@ -622,7 +548,7 @@
               "blockId": null
             },
             {
-              "id": "df42b6a2-0197-4b2f-96d5-24b05f449fc7",
+              "id": "01a18b4f-9cf2-79a3-b60a-0e4ced2ec1db",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/UHNt40PiTkEK.jpg",
               "sortOrder": 5,
               "description": "",
@@ -630,7 +556,7 @@
               "blockId": null
             },
             {
-              "id": "6e44616b-4c47-47bb-b9a8-f31bfda9ba90",
+              "id": "01a18b4f-9cf2-7dd8-97e4-8a40d3ada330",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Czvdb7PwrYH0.jpg",
               "sortOrder": 6,
               "description": "",
@@ -638,7 +564,7 @@
               "blockId": null
             },
             {
-              "id": "6453fbf1-f7cc-4ef8-b994-b1d7ff2523ca",
+              "id": "01a18b4f-9cf3-745a-ad09-a6a0109c0bc9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/d0EmqniDo9fL.jpg",
               "sortOrder": 7,
               "description": "",
@@ -650,140 +576,6 @@
         }
       ],
       "displayOrder": 10
-    },
-    {
-      "id": "fc4d39a8-d400-4126-bdee-7834ebcacc20",
-      "name": "스탠다드 로얄(오션뷰) -8",
-      "description": "",
-      "roomInfo": "",
-      "usageGuide": "원룸형: 침대룸+화장실+테라스\r\n* 취사불가 \r\n\r\n[ 인 원 추 가 요 금 ]\r\n(1박기준/현장결제)\r\n영유아포함 1인당 10,000원\r\n※ 최대인원 초과 입실불가",
-      "group": null,
-      "size": 3.31,
-      "baseOccupancy": 2,
-      "maxOccupancy": 4,
-      "totalRoomCount": {
-        "bedroom": 1,
-        "bathroom": 1,
-        "livingRoom": 0,
-        "ondol": 0,
-        "kitchen": 0
-      },
-      "bedTypes": [
-        "더블 베드"
-      ],
-      "bedConfigs": [
-        {
-          "roomIndex": 1,
-          "roomKind": "bedroom",
-          "bedCount": {
-            "double": 1,
-            "single": 0,
-            "bunkBed": 0,
-            "queen": 0,
-            "king": 0,
-            "family": 0,
-            "sofaBed": 0,
-            "beddingSet": 0
-          }
-        }
-      ],
-      "amenities": [
-        "냉장고",
-        "수건",
-        "침대방",
-        "전기포트",
-        "무료 WiFi",
-        "에어컨",
-        "샴푸",
-        "바디워시",
-        "헤어드라이어",
-        "TV",
-        "금연"
-      ],
-      "roomViews": [
-        "바다전망(씨뷰)"
-      ],
-      "roomStructures": [
-        "원룸형"
-      ],
-      "status": "inactive",
-      "timeSettings": {
-        "timeSettingType": "property",
-        "checkin": "",
-        "checkout": "",
-        "checkinDeadline": ""
-      },
-      "roomOptions": {
-        "petState": "N",
-        "poolState": "N",
-        "barbecueState": "N"
-      },
-      "images": [
-        {
-          "thumbnail": [
-            {
-              "id": "328c1444-e484-49ee-9d6e-937dec4e86a5",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/gxlHRUseQNM0.jpg",
-              "sortOrder": 1,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            }
-          ],
-          "interior": [
-            {
-              "id": "d8de9043-3f75-4266-86ca-f1bc588fac5c",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/4iC8dyJ2GPKm.jpg",
-              "sortOrder": 1,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "77603263-cb01-4347-9097-4f0a60f1d62e",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/q4ymS9WCM28o.jpg",
-              "sortOrder": 2,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "8694a784-07cd-440c-8bfc-364d72c8cc0d",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/4vGXswQlK8op.jpg",
-              "sortOrder": 2,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "78db21fc-1a0a-4957-a111-156ae80d97ec",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/h4ECSgxDIQ3m.jpg",
-              "sortOrder": 3,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "e8823d6d-f47b-4230-96c2-2a0c745017e5",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/stKX89NZFCYv.jpg",
-              "sortOrder": 3,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "9afc4e2f-6642-4a40-924e-9e94e2e1905a",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/07/20/kdwEeyuFgStT.jpg",
-              "sortOrder": 4,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            }
-          ],
-          "exterior": [ ]
-        }
-      ],
-      "displayOrder": 16
     },
     {
       "id": "ec8b75be-2ecd-463c-bade-35ae330135e6",
@@ -823,18 +615,18 @@
         }
       ],
       "amenities": [
-        "전기포트",
-        "TV",
-        "금연",
-        "바디워시",
         "헤어드라이어",
-        "욕실용품",
-        "냉장고",
         "수건",
+        "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
         "침대방",
+        "금연",
         "샴푸",
+        "바디워시",
         "무료 WiFi",
-        "에어컨"
+        "욕실용품"
       ],
       "roomViews": [
         "바다전망(씨뷰)"
@@ -858,7 +650,7 @@
         {
           "thumbnail": [
             {
-              "id": "fb704045-b976-4bc4-9fd5-dbe7672ed917",
+              "id": "01a18b4f-254e-717a-b44b-1aab93c287c3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Ogn60ZSxA392.jpg",
               "sortOrder": 1,
               "description": "",
@@ -868,7 +660,7 @@
           ],
           "interior": [
             {
-              "id": "c7044704-b98f-4006-a553-a1e70ac47aca",
+              "id": "01a18b4f-2554-746b-91b8-d1693b91c883",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Gp2q3DhRLBaS.jpg",
               "sortOrder": 2,
               "description": "",
@@ -876,7 +668,7 @@
               "blockId": null
             },
             {
-              "id": "6b210ed1-9f81-4a36-8e52-19506a2ec0c9",
+              "id": "01a18b4f-2554-7ec3-910e-277aed4b2759",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/TKeMp2lP4CFS.jpg",
               "sortOrder": 3,
               "description": "",
@@ -884,7 +676,7 @@
               "blockId": null
             },
             {
-              "id": "bab55acb-8886-4ef0-92de-a4797c575d9a",
+              "id": "01a18b4f-2555-76d3-90c5-2c2430568487",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/xeIoaBLy54V2.jpg",
               "sortOrder": 4,
               "description": "",
@@ -892,7 +684,7 @@
               "blockId": null
             },
             {
-              "id": "18ad0ea6-362d-42dd-921a-71d2dd11ff0f",
+              "id": "01a18b4f-2555-7dc3-80d0-09353547bfbd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/i8jFwy46d95z.jpg",
               "sortOrder": 5,
               "description": "",
@@ -900,7 +692,7 @@
               "blockId": null
             },
             {
-              "id": "ce8efffa-6fc9-4dab-89cc-8d665ebf853a",
+              "id": "01a18b4f-255c-7c6e-a19f-bfa9d9351c93",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/EXAq9YVc6dJ0.jpg",
               "sortOrder": 6,
               "description": "",
@@ -908,7 +700,7 @@
               "blockId": null
             },
             {
-              "id": "79e6b280-11b0-4bfc-9b70-8be8531a6901",
+              "id": "01a18b4f-25ac-7e94-b379-256e9a94cae2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/ceN8dM90bQoF.jpg",
               "sortOrder": 7,
               "description": "",
@@ -916,7 +708,7 @@
               "blockId": null
             },
             {
-              "id": "cbb7ff3d-ab9c-44bd-a303-ed842e5abbf9",
+              "id": "01a18b4f-25ad-722e-90cf-96feb9bd56af",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/hdUHvSJebTLI.jpg",
               "sortOrder": 8,
               "description": "",
@@ -924,7 +716,7 @@
               "blockId": null
             },
             {
-              "id": "bf4db028-d453-4f77-b7e2-30ebbf5237cc",
+              "id": "01a18b4f-25b2-7cb3-ba39-5d2e43200604",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/6eTHcC3D1s97.jpg",
               "sortOrder": 9,
               "description": "",
@@ -975,18 +767,18 @@
         }
       ],
       "amenities": [
-        "무료 WiFi",
+        "헤어드라이어",
+        "수건",
         "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
         "샴푸",
         "바디워시",
-        "헤어드라이어",
-        "전기포트",
-        "냉장고",
-        "욕실용품",
-        "TV",
-        "금연",
-        "수건",
-        "침대방"
+        "무료 WiFi",
+        "욕실용품"
       ],
       "roomViews": [
         "바다전망(씨뷰)"
@@ -1010,7 +802,7 @@
         {
           "thumbnail": [
             {
-              "id": "2c5af2af-457d-4b32-aa51-b2389213e98f",
+              "id": "01a18b50-b311-783e-8393-16edb80881f2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/zhVs8t1oYbCc.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1020,7 +812,7 @@
           ],
           "interior": [
             {
-              "id": "f4369408-6037-4fb6-8889-16648e70f02d",
+              "id": "01a18b50-b311-7af9-9010-95715bd54802",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/7MQcIy526jgW.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1028,7 +820,7 @@
               "blockId": null
             },
             {
-              "id": "74089748-9be7-4bd5-847d-c1c30829033c",
+              "id": "01a18b50-b311-7bd9-a259-2b655bf53b9d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/zMKeTUg0tBvk.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1036,7 +828,7 @@
               "blockId": null
             },
             {
-              "id": "d0ea7370-06bf-429d-9b0c-dcc3de303e00",
+              "id": "01a18b50-b311-7c6a-a887-fc6033bf6d01",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/4K5vM8z0PIYV.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1044,7 +836,7 @@
               "blockId": null
             },
             {
-              "id": "d72a6f53-de92-4e3f-97af-f1540e931626",
+              "id": "01a18b50-b311-7c98-acd9-7aec197f52c9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/rSkJ9btwsHvm.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1052,7 +844,7 @@
               "blockId": null
             },
             {
-              "id": "7a2f5814-d881-4319-b72b-4a534d0703a3",
+              "id": "01a18b50-b311-7d46-bf86-fc86f98d040f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/8vpe5NSjy2WE.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1060,7 +852,7 @@
               "blockId": null
             },
             {
-              "id": "599c37de-ee53-4bb5-90e1-4b393a7b1cf2",
+              "id": "01a18b50-b311-7d82-99e3-9e8ccdd1de3e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/KNTIFb40SLJ8.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1068,7 +860,7 @@
               "blockId": null
             },
             {
-              "id": "a003f2a2-b5d8-48c4-b342-2fec8a1c2969",
+              "id": "01a18b50-b311-7ee5-97d0-1af017513407",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/zcGkDV3rgfjR.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1121,15 +913,15 @@
       "amenities": [
         "헤어드라이어",
         "수건",
-        "침대방",
-        "전기포트",
-        "무료 WiFi",
         "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
         "샴푸",
         "바디워시",
-        "냉장고",
-        "TV",
-        "금연"
+        "무료 WiFi"
       ],
       "roomViews": [
         "바다전망(씨뷰)"
@@ -1153,7 +945,7 @@
         {
           "thumbnail": [
             {
-              "id": "133af9fa-305c-418f-af70-1b414cfa44c3",
+              "id": "01a18b51-65db-7fc5-a085-7722e8e2f8d3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/2qWTntUA70Cs.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1163,7 +955,7 @@
           ],
           "interior": [
             {
-              "id": "c6e147e8-b7e1-4b45-9117-43c8cbce43e5",
+              "id": "01a18b51-65dc-7178-aa18-329fccac3b6c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/MJUye3QhApqP.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1171,7 +963,7 @@
               "blockId": null
             },
             {
-              "id": "600fd851-71ed-4fe3-922a-f561001ddb3a",
+              "id": "01a18b51-65dc-718f-9435-ecbb1a4cb76d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/5aHwTo4i0IA2.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1179,7 +971,7 @@
               "blockId": null
             },
             {
-              "id": "967b9f6c-4747-4cca-b6b9-cbb96155239c",
+              "id": "01a18b51-65dc-71bc-8a0a-ce9e52313f6f",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/e86PfKmi0bga.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1187,7 +979,7 @@
               "blockId": null
             },
             {
-              "id": "6c8004d3-8580-46de-a988-8c11608225cc",
+              "id": "01a18b51-65dc-71e3-89fd-93e8b932c588",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/fHZc4lGL5zyd.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1195,7 +987,7 @@
               "blockId": null
             },
             {
-              "id": "0eb6907c-7c60-4543-8ed9-f309fc5ecdb3",
+              "id": "01a18b51-65dc-721d-92fe-611acc213f48",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/kTtV08c43IpE.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1203,7 +995,7 @@
               "blockId": null
             },
             {
-              "id": "05e2a0c5-8c8b-4b4e-a5e4-fa6be514f842",
+              "id": "01a18b51-65dc-7246-a43c-60dffca797c2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/MgU48eNzwiYx.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1211,7 +1003,7 @@
               "blockId": null
             },
             {
-              "id": "28099daa-b2f6-45f9-ad72-8de5568bd1c3",
+              "id": "01a18b51-65dc-725b-b6d8-5023006a082b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/8LE3VpjxXbyH.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1276,21 +1068,21 @@
         }
       ],
       "amenities": [
-        "전자레인지",
-        "수건",
-        "취사시설/도구",
-        "에어컨",
-        "샴푸",
-        "욕실용품",
-        "냉장고",
-        "TV",
-        "바디워시",
         "헤어드라이어",
-        "침대방",
+        "수건",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "냉장고",
+        "전자레인지",
         "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "바디워시",
         "무료 WiFi",
         "인덕션",
-        "금연"
+        "욕실용품"
       ],
       "roomViews": [ ],
       "roomStructures": [
@@ -1312,7 +1104,7 @@
         {
           "thumbnail": [
             {
-              "id": "43ce2df7-b62b-4af0-9a13-5e41bbbe7aac",
+              "id": "01a18b53-51f0-762c-ad85-2a62d38bb6bb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/rYJX1klMiCIF.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1322,7 +1114,7 @@
           ],
           "interior": [
             {
-              "id": "58936418-68f1-48d8-8189-1b4be1207a55",
+              "id": "01a18b53-51f0-7941-849a-67ea79f692e3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/5AEmGMFda8Dv.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1330,7 +1122,7 @@
               "blockId": null
             },
             {
-              "id": "b3916fb1-a37e-4295-9096-ccf888af5e10",
+              "id": "01a18b53-51f0-795a-89db-708340addd05",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/fnqOSz2mdPhb.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1338,7 +1130,7 @@
               "blockId": null
             },
             {
-              "id": "cbb78b4b-2285-4971-b122-0c5745de5f8c",
+              "id": "01a18b53-51f0-7966-96d8-59d612d17fb7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/P720YVmxSlry.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1346,7 +1138,7 @@
               "blockId": null
             },
             {
-              "id": "3158bb20-7639-4c0a-8cb1-6a2e60efdca7",
+              "id": "01a18b53-51f0-7993-9b73-418413c89fb7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/F9sxw6nXO2eR.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1354,7 +1146,7 @@
               "blockId": null
             },
             {
-              "id": "c707c7ec-47a1-4f41-b848-bfbefaf599bb",
+              "id": "01a18b53-51f0-79ae-add1-df20afcfe2c4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/HW5T203mc6Ay.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1362,7 +1154,7 @@
               "blockId": null
             },
             {
-              "id": "f81e787c-6ddb-4aa0-81e5-d9d45b275a20",
+              "id": "01a18b53-51f0-79ba-bb09-93de40790fdf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/uvyT8t6LpZqm.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1370,7 +1162,7 @@
               "blockId": null
             },
             {
-              "id": "6f26b438-9897-4f30-99bc-4929c9191eba",
+              "id": "01a18b53-51f0-79e1-9857-049386ec7cdc",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/G4djeKBFuWmh.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1378,7 +1170,7 @@
               "blockId": null
             },
             {
-              "id": "ab34421a-e27b-4c58-b604-884654ea8281",
+              "id": "01a18b53-51f0-79ed-ae71-ef21fef11478",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/miEldXI3CkWu.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1386,7 +1178,7 @@
               "blockId": null
             },
             {
-              "id": "b418bb25-c81b-4d37-8a64-6974520cf7da",
+              "id": "01a18b53-51f0-7a04-970e-a476f1896c29",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/dr3fH5lgWQOs.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1394,7 +1186,7 @@
               "blockId": null
             },
             {
-              "id": "12e1f9aa-7a6a-4b42-8ddf-8777307f559c",
+              "id": "01a18b53-51f0-7a2a-bac6-1edf1f7cbf71",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/ja4mTIwq5E0P.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1402,7 +1194,7 @@
               "blockId": null
             },
             {
-              "id": "706c5d6b-4532-4e42-b242-f2dccacb9b60",
+              "id": "01a18b53-51f0-7a39-96ac-7b7a60f95ca2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/E7wSjl3CIdJM.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1467,21 +1259,21 @@
         }
       ],
       "amenities": [
-        "TV",
-        "수건",
-        "침대방",
         "헤어드라이어",
-        "욕실용품",
+        "수건",
+        "에어컨",
+        "TV",
         "취사시설/도구",
         "냉장고",
+        "전자레인지",
+        "전기포트",
+        "침대방",
+        "금연",
         "샴푸",
         "바디워시",
-        "에어컨",
-        "전기포트",
         "무료 WiFi",
         "인덕션",
-        "전자레인지",
-        "금연"
+        "욕실용품"
       ],
       "roomViews": [
         "바다전망(씨뷰)"
@@ -1505,7 +1297,7 @@
         {
           "thumbnail": [
             {
-              "id": "d37e7a8d-ede0-4950-b003-87c0337377c6",
+              "id": "01a18b51-5f4d-7bb7-9bd5-e02952d597f0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/T4a0FwDlEmKR.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1515,7 +1307,7 @@
           ],
           "interior": [
             {
-              "id": "18f170d3-634c-4a33-a8fc-992ee4a0d7b9",
+              "id": "01a18b51-5f4f-749e-8221-890ea9fcfc54",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/8uQNDgLtfd5p.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1523,7 +1315,7 @@
               "blockId": null
             },
             {
-              "id": "12114afb-055a-44db-933b-da9b896be2a4",
+              "id": "01a18b51-5f4f-74f1-a5f9-e24c58e480b7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/faxMulewSjLm.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1531,7 +1323,7 @@
               "blockId": null
             },
             {
-              "id": "bb0f688f-163b-466e-944d-c46a37c8bdbc",
+              "id": "01a18b51-5f4f-7535-a873-d1a005022fdb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/Wr1JtM7Rv3eP.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1539,7 +1331,7 @@
               "blockId": null
             },
             {
-              "id": "eb7b312e-4cee-4836-a016-b24fd4857b3c",
+              "id": "01a18b51-5f4f-7563-96ed-a001a84c6865",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/LB1XtROWkbYe.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1547,7 +1339,7 @@
               "blockId": null
             },
             {
-              "id": "95a38ca6-db3d-4d91-88c1-0901d8b275a6",
+              "id": "01a18b51-5f4f-7577-8330-84a01ced7ee5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/SZOauxVQsczB.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1555,7 +1347,7 @@
               "blockId": null
             },
             {
-              "id": "fddc009c-cc10-4da8-8bd9-6ff1e0cb569b",
+              "id": "01a18b51-5f4f-75a6-b52e-e624cdcca87a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/stjYGJRBkxpN.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1563,7 +1355,7 @@
               "blockId": null
             },
             {
-              "id": "dcac49e5-e9e4-4d5f-ba73-050a6557f9e6",
+              "id": "01a18b51-5f4f-75d5-a491-b1c5eb0ad593",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/x25CzrBXU3Py.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1571,7 +1363,7 @@
               "blockId": null
             },
             {
-              "id": "a68c71c7-03cb-4c0e-b4f5-e9434d5fc1e8",
+              "id": "01a18b51-5f4f-7845-aff6-ce341d2889bf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/2vxarMd597C0.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1579,7 +1371,7 @@
               "blockId": null
             },
             {
-              "id": "a2ce08de-5b62-4e35-895d-d55081f2f6db",
+              "id": "01a18b51-5f4f-789d-8d92-1fa96af740f4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/7CEyGB8bSoVd.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1587,7 +1379,7 @@
               "blockId": null
             },
             {
-              "id": "da979719-fa37-4da2-8f38-b372f6889910",
+              "id": "01a18b51-5f4f-78c3-9dc3-1b4ff9fd2e66",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/6RadWNOiCTMl.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1595,7 +1387,7 @@
               "blockId": null
             },
             {
-              "id": "f2064e00-3072-4a98-b288-66944f4bec94",
+              "id": "01a18b51-5f4f-7f22-b59a-162a1a2382b9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/WZ9rpJu6EK5M.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1603,7 +1395,7 @@
               "blockId": null
             },
             {
-              "id": "99efc95a-a5be-473e-8ed0-888dab449d13",
+              "id": "01a18b51-5f4f-7f3a-8eb3-e302601cd7b6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/02/13/siHDr98wP1Od.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1653,18 +1445,18 @@
         }
       ],
       "amenities": [
-        "욕실용품",
-        "샴푸",
-        "전기포트",
-        "무료 WiFi",
-        "에어컨",
-        "침대방",
-        "수건",
-        "냉장고",
-        "바디워시",
         "헤어드라이어",
+        "수건",
+        "에어컨",
         "TV",
-        "금연"
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
+        "샴푸",
+        "바디워시",
+        "무료 WiFi",
+        "욕실용품"
       ],
       "roomViews": [ ],
       "roomStructures": [
@@ -1686,7 +1478,7 @@
         {
           "thumbnail": [
             {
-              "id": "0fa69ae1-a11b-4e38-8592-9fc343fa37fd",
+              "id": "01a18b4f-df85-7adb-9e25-21985f74acae",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/LO7glTh8jDzY.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1696,7 +1488,7 @@
           ],
           "interior": [
             {
-              "id": "b8c0332a-b3f5-4084-85e0-a7d006387b7d",
+              "id": "01a18b4f-df85-7b60-8397-156f39998714",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/5YHwEemCx3Zz.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1704,7 +1496,7 @@
               "blockId": null
             },
             {
-              "id": "8867059a-232f-4bcd-9210-79bbdf07f1b0",
+              "id": "01a18b4f-df85-7c74-9de3-d3c63035c7f9",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/FM0OAXpzkl9E.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1712,7 +1504,7 @@
               "blockId": null
             },
             {
-              "id": "e09d666d-2538-44df-b728-5580c6c7daef",
+              "id": "01a18b4f-df85-7cc9-87c3-5b5a806920c4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/oQVYL960ZzSm.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1720,7 +1512,7 @@
               "blockId": null
             },
             {
-              "id": "3e1c0cd7-480e-4010-9c2a-53f1a838002f",
+              "id": "01a18b4f-df85-7dad-af82-89aac036ed07",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/pKxsPMyCUfae.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1770,18 +1562,18 @@
         }
       ],
       "amenities": [
-        "욕실용품",
         "헤어드라이어",
-        "냉장고",
         "수건",
-        "무료 WiFi",
+        "에어컨",
+        "TV",
+        "냉장고",
+        "전기포트",
+        "침대방",
+        "금연",
         "샴푸",
         "바디워시",
-        "TV",
-        "금연",
-        "침대방",
-        "전기포트",
-        "에어컨"
+        "무료 WiFi",
+        "욕실용품"
       ],
       "roomViews": [ ],
       "roomStructures": [
@@ -1803,7 +1595,7 @@
         {
           "thumbnail": [
             {
-              "id": "36415830-1f8c-42a1-adb1-4d030a73a691",
+              "id": "01a18b53-5472-72d1-88fc-336e5e9b6931",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/KdFIeUZAJm8g.jpg",
               "sortOrder": 1,
               "description": "",
@@ -1813,7 +1605,7 @@
           ],
           "interior": [
             {
-              "id": "a353bfe6-6add-425e-a424-f9fca6cee619",
+              "id": "01a18b53-5472-72fe-b5bc-987f673811ea",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/5uoSnhfACOwM.jpg",
               "sortOrder": 2,
               "description": "",
@@ -1821,7 +1613,7 @@
               "blockId": null
             },
             {
-              "id": "07caf1d6-c1fb-4ce8-ad0e-428c502be90e",
+              "id": "01a18b53-5472-735d-bd18-cfa183797682",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/uSDLR2lkinUd.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1829,7 +1621,7 @@
               "blockId": null
             },
             {
-              "id": "1a6df6fe-b695-4239-a5a5-4f9ba76b3d00",
+              "id": "01a18b53-5472-7374-84eb-a55a8ecee66d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/uO3hBeaojCnJ.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1837,7 +1629,7 @@
               "blockId": null
             },
             {
-              "id": "0cd1801a-c372-414d-9998-54a5ce1b209a",
+              "id": "01a18b53-5472-73b0-ad01-e84fcccc83e7",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2021/12/09/K3XN21HSFpA9.jpg",
               "sortOrder": 5,
               "description": "",
@@ -2692,10 +2484,6 @@
           "groupName": ""
         },
         {
-          "id": "fffb81a1-b0bd-4a28-bce4-15ef3dac5488",
-          "images": [ ]
-        },
-        {
           "id": "cf674ea4-d535-4754-ab83-2c101133997b",
           "name": "스탠다드 로얄1(오션뷰/금연객실)",
           "images": [
@@ -2810,10 +2598,6 @@
           ],
           "nameEn": "",
           "groupName": ""
-        },
-        {
-          "id": "fc4d39a8-d400-4126-bdee-7834ebcacc20",
-          "images": [ ]
         },
         {
           "id": "ec8b75be-2ecd-463c-bade-35ae330135e6",
@@ -3538,7 +3322,11 @@
           "id": "d5ddb4aa-e373-4620-bb2b-6fabf50bddca",
           "images": [ ]
         }
-      ]
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
     }
   }
 }
